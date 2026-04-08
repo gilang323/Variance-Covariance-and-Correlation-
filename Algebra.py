@@ -2,7 +2,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-#dummy data
+#Dummy data
 xData = np.array([5, 10, 7, 8, 5]) // salary in millions
 yData = np.array([600, 750, 620, 700, 530]) //credit score 
 
